@@ -10,6 +10,7 @@ hash = "a3d8040492dd3a7eccacdf81632630683b2bd56ddc06cff298600a4085974807"
 
 [versions]
 fabric = "0.20.1"
+forge = "21.1.265"
 minecraft = "1.21.1"
 
 [options]
