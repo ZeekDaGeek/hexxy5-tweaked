@@ -236,10 +236,6 @@ file = "mods/easy-shulker-boxes.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/easy-villagers.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/embeddedcomputer.pw.toml"
 metafile = true
 
