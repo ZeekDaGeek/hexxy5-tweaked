@@ -1,0 +1,13 @@
+name = "KleeSlabs"
+filename = "kleeslabs-fabric-1.21.1-21.1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7uh75ruZ/versions/iZpfTrGy/kleeslabs-fabric-1.21.1-21.1.11.jar"
+hash-format = "sha512"
+hash = "c75c6ec109061568b3e3daa5df02281aa5d75c46cd45f0a7dfe97807a817aae06642841f7d5ca02065cbc2339f5e8937d50790daef96cee2ea782668560b0b30"
+
+[update]
+[update.modrinth]
+mod-id = "7uh75ruZ"
+version = "iZpfTrGy"

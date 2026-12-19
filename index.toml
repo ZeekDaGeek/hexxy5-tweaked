@@ -140,6 +140,10 @@ file = "mods/chunkyborder.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/client-tweaks.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 metafile = true
 
@@ -157,6 +161,10 @@ metafile = true
 
 [[files]]
 file = "mods/copycats.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
 metafile = true
 
 [[files]]
@@ -352,6 +360,10 @@ metafile = true
 
 [[files]]
 file = "mods/kilt.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/kleeslabs.pw.toml"
 metafile = true
 
 [[files]]
@@ -583,6 +595,10 @@ metafile = true
 
 [[files]]
 file = "mods/tide.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
 metafile = true
 
 [[files]]
