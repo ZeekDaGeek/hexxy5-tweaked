@@ -451,6 +451,10 @@ file = "mods/no-chat-restrictions.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/no-enderman-grief.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/observable.pw.toml"
 metafile = true
 
