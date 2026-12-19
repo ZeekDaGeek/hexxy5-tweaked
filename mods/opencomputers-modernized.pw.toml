@@ -1,0 +1,13 @@
+name = "OpenComputers: Modernized"
+filename = "opencomputers-fabric-1.10.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5ohMkyqo/versions/uJdSIQLM/opencomputers-fabric-1.10.8.jar"
+hash-format = "sha512"
+hash = "919e9a43735949ea7ed3014506fadc2cfd2eef08c0798505d6b528dd808acd23f683ed1f8f98c81deefcad279afd2010fd5f7b80476fa3ab16e2cd334970213a"
+
+[update]
+[update.modrinth]
+mod-id = "5ohMkyqo"
+version = "uJdSIQLM"

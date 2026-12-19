@@ -403,6 +403,10 @@ file = "mods/material-beacons.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/mixin-helper.pw.toml"
 metafile = true
 
@@ -464,6 +468,10 @@ metafile = true
 
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/opencomputers-modernized.pw.toml"
 metafile = true
 
 [[files]]
