@@ -573,11 +573,6 @@ hash = "8ddf91f7bd939217adb3cd935f56c174dc47a72267be6ea093757da493c5a3b9"
 metafile = true
 
 [[files]]
-file = "mods/no-enderman-grief.pw.toml"
-hash = "e56cb2f1c4ef66408f6279925ecab8149c40a6e8f2a9a70427f15c5c659f2e08"
-metafile = true
-
-[[files]]
 file = "mods/observable.pw.toml"
 hash = "44f1ed305b7a592bb399132cd9790ef0c78123d9ffd3306f2e08a7d1f1c11252"
 metafile = true
