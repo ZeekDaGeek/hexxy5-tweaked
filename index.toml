@@ -18,7 +18,7 @@ hash = "2a048d85f0cff9d79e9b08eb10544af989edebfdcce85223490604eb059e3aa4"
 
 [[files]]
 file = "config/fabrication/features.ini"
-hash = "00bc28055995074b2538bd543d5f7853f2b3b783a9c58f2342c258d911189058"
+hash = "b8c905d0f5c7d4cd2a76eae670dc3c4f35078e12fcf8c69f938bdfb2ea8126a1"
 
 [[files]]
 file = "config/fabrication/item_despawn.ini"
