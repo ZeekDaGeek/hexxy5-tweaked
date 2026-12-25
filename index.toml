@@ -394,6 +394,11 @@ hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
 metafile = true
 
 [[files]]
+file = "mods/hex-spell-wheel.pw.toml"
+hash = "148a34ed4e3ce4083a64c3ea95fc0feee8f54e782f1a8c011007bc0c22c7b491"
+metafile = true
+
+[[files]]
 file = "mods/hexal.pw.toml"
 hash = "83a132233f1f1387a9938942359219ed4d3676757e0ed2a91349cf2af5f534fb"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Hex Spell Wheel"
+filename = "spellwheel-fabric-1.2.3+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wrrWnqYi/versions/jza0CxMX/spellwheel-fabric-1.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "75bfd838b028576d2cc5713199f74b40e7ee7d31f854a3ed6e72c1c1784ef37f94cc4ae45ee9e672e38d999929e741171cecfdd9bbe7dda89449b9b2f67e9ea9"
+
+[update]
+[update.modrinth]
+mod-id = "wrrWnqYi"
+version = "jza0CxMX"
