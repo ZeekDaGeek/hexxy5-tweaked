@@ -84,6 +84,11 @@ hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
 metafile = true
 
 [[files]]
+file = "mods/accessorify.pw.toml"
+hash = "43be9c51bfb37031e152d4294c5ccbea231066cd4ba420b64735f4fcb9b36d29"
+metafile = true
+
+[[files]]
 file = "mods/aero_cam_sync.pw.toml"
 hash = "624c639ef3d79f0f4dbdc06ef0a3ec67aea295845368a172dca5c47f743c5596"
 metafile = true
