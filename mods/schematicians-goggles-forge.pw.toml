@@ -1,0 +1,14 @@
+name = "Schematician's Goggles"
+filename = "schematician-0.11.0.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/1ia4vWrJ/versions/XoHzQfQt/schematician-0.11.0.jar"
+hash-format = "sha512"
+hash = "a6bea9db6526828146a5ade3b1ab8e81926b519cfa2ce597c3e9d7f047bc74acb791e6854c104ecc962757b077f0640d34a610480532cc7845ab83805df5d0f7"
+
+[update]
+[update.modrinth]
+mod-id = "1ia4vWrJ"
+version = "XoHzQfQt"

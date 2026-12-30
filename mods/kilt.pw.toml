@@ -1,13 +1,13 @@
 name = "Kilt"
-filename = "Kilt-21.1.19.jar"
+filename = "Kilt-21.1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/t87XZEqv/versions/VPSWBxqv/Kilt-21.1.19.jar"
+url = "https://cdn.modrinth.com/data/t87XZEqv/versions/TB4HW9dR/Kilt-21.1.21.jar"
 hash-format = "sha512"
-hash = "67f096d08fea5ef65207eb3fc4a2ddb36eb7eb4d539fc7b3a8c729a4458f0f3228541fcd79680b3887b3bf2344da55c7535c603140100d8600575124faa2d882"
+hash = "691036f58aff31fcaef082a63ddf1a856e39566bf4d29d9eb2885ff77df7a4377f33465b2a624689fd73deb786dae21ab05827f93b4fd8d8363052dbb26e7413"
 
 [update]
 [update.modrinth]
 mod-id = "t87XZEqv"
-version = "VPSWBxqv"
+version = "TB4HW9dR"

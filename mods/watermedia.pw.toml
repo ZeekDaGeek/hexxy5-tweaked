@@ -1,13 +1,13 @@
 name = "WATERMeDIA: Multimedia API"
-filename = "watermedia-2.0.75.jar"
+filename = "watermedia-3.0.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/G922NeHS/versions/YeFu9g4R/watermedia-2.0.75.jar"
+url = "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
 hash-format = "sha512"
-hash = "5cb2e84e34662fcb930aa99e75669c44671764fff992672d4901107e220e0703b0d3c96dee1467ae2dcc204c66f653047e025d645ab266205cc4c725d4e817a8"
+hash = "057bf6a2fbc682277b7b47c2937ba85c43f51a365e6128beddc4941099862f2db4a6bbf4f858fc8481ae9fca1060a535e62cd9d709a702f35e9c7736a1c962e1"
 
 [update]
 [update.modrinth]
 mod-id = "G922NeHS"
-version = "YeFu9g4R"
+version = "Gx14WSSj"
