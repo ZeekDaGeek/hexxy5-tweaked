@@ -369,6 +369,10 @@ hash = "177dc9572f464fdb10ae8a9e3de3566c4cec7195146f5336f3fa4bf441fbd17e"
 metafile = true
 
 [[files]]
+file = "mods/findme.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/fishcasting.pw.toml"
 hash = "8586f377cf87d1aa3ac430576711d9b2b07bc8f985afa4832ba1502d4eb5ad7a"
 metafile = true
