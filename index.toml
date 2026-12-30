@@ -70,7 +70,7 @@ hash = "5becce9b6f4a7c83c4ffd6568562b81f613f14b9ea0455981478e42eb1aef1f5"
 
 [[files]]
 file = "forge-mod-update.sh"
-hash = "0dc53fdd9449543778eec642e426a965eb3231af6188799c7951869802a1342f"
+hash = "bb5469ef1cb9bc840ea8fd5c18942bde0c86912171a09ad02d09948b723f4dc8"
 
 [[files]]
 file = "mods/HexParty.pw.toml"
