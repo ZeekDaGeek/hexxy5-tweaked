@@ -169,12 +169,12 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked-fabric.pw.toml"
-hash = "611603d0c334bfec1c85d999f71f4c3d4d407545e81e92a4bcec55711c0bc6a4"
+hash = "84e22a92dbd2faf4c84cd0adb4097668c6041a08d779a18ee7ec056f67b1047a"
 metafile = true
 
 [[files]]
 file = "mods/cc-tweaked-forge.pw.toml"
-hash = "257ef6b7f7bf7ddb339077da6b2adf4e0c64f9a9ea9b9dabc35f284fbc9368b1"
+hash = "d2bfc45ce393a9bbafe01f2264266068f7b008fbc4e633cd65e90bf73fa3bb14"
 metafile = true
 
 [[files]]

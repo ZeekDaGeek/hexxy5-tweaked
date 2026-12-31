@@ -1,13 +1,13 @@
 name = "CC: Tweaked"
-filename = "cc-tweaked-1.21.1-fabric-1.123.1.jar"
+filename = "cc-tweaked-1.21.1-fabric-1.121.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/tOtKrIbd/cc-tweaked-1.21.1-fabric-1.123.1.jar"
+url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/ThbQoK4I/cc-tweaked-1.21.1-fabric-1.121.0.jar"
 hash-format = "sha512"
-hash = "02c701108527119afd3b1caa05e9751f54e3c6e8c5e6e20cd0fd1f7cee19c281b9a15e40e558ea792d010ae8b663d6e976772a2397052b1feddc30438521a4a1"
+hash = "7f00c7ed5011d817c8c1405400c1738ddf13971c4a0b7f7a9aa5d98f5e41cc7ac0915c99e36a751e134f009158a1c0078ca354da8395058671d7c40eafc738fd"
 
 [update]
 [update.modrinth]
 mod-id = "gu7yAYhd"
-version = "tOtKrIbd"
+version = "ThbQoK4I"
