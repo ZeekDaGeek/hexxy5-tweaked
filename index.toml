@@ -178,6 +178,11 @@ hash = "d2bfc45ce393a9bbafe01f2264266068f7b008fbc4e633cd65e90bf73fa3bb14"
 metafile = true
 
 [[files]]
+file = "mods/chance-cubes-forge.pw.toml"
+hash = "9259db5fc0534fa4680a0b816d582f1787d0a981e38e72fd55ceee750c86aa9b"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "7fe287ca1bed0ad67f37e62a5816da7b7ae59486102c5e4b7532f0a999444527"
 metafile = true
