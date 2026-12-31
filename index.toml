@@ -807,12 +807,12 @@ metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries.pw.toml"
-hash = "dc06a3a1aeb539c3c6fa9214cbf5be0a4a2fd9bb8d47358890d7fff2a24977eb"
+hash = "3a9b775adcf03ffc9c713904afe878c02e66ee681b81ad7205e5cff10dbac777"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
+hash = "3a9b775adcf03ffc9c713904afe878c02e66ee681b81ad7205e5cff10dbac777"
 metafile = true
 
 [[files]]
